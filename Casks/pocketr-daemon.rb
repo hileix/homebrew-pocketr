@@ -1,6 +1,6 @@
 cask "pocketr-daemon" do
-  version "27.0101.5"
-  sha256 "1fde8602917c5163db8a4d9d5bade630d202b7692e18bb5867b776c03a0369ed"
+  version "27.0101.6"
+  sha256 "22a8858a949c7764adf59ef78395a78e8bd8279af18bb05df8b61ecdcbf55039"
 
   url "https://github.com/hileix/homebrew-pocketr/releases/download/v#{version}/pocketr-daemon.zip"
   name "PocketR Daemon"
